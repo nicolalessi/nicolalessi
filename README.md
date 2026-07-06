@@ -60,6 +60,5 @@ I build things, ship them, and get users — consistently, without budgets.
 
 [![Website](https://img.shields.io/badge/-vexp.dev-000000?style=flat-square&logo=safari&logoColor=white)](https://vexp.dev)
 [![LinkedIn](https://img.shields.io/badge/-Nicola_Alessi-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolalessi)
-[![Email](https://img.shields.io/badge/-nicola@vexp.dev-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nicola@vexp.dev)
 
 ---
