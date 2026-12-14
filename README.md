@@ -72,7 +72,7 @@ Find a real problem, ship fast, get users without a marketing budget.
 |------|---------|---------------|
 | 2026 | **[Loopback](https://loopback.so)** | AI support engineer: from ticket to verified release, co-founded with Antonio Verdiglione |
 | 2026 | **[vexp](https://vexp.dev)** | Context & verification engine for AI coding agents: $130K+ AppSumo sales, 33K+ installs |
-| 2026 | **[Brain0](https://github.com/Brain0-ai/brain0)** | Open-source black box for AI-written code (278 ⭐), built with Antonio |
+| 2026 | **[Brain0](https://github.com/Brain0-ai/brain0)** | Open-source black box for AI-written code (278 ⭐), built with Antonio Verdiglione |
 | 2026 | **[Horizon](https://github.com/Vexp-ai/horizon)** | Open research: 7B local model from 64.9 to 79.2 avg with verification |
 | 2026 | **[Quibo](https://quibo.cc)** | Agentic SEO engine: 3.1% CTR, 3.3K AI citations in six months on vexp.dev |
 | 2026 | **[VaultScan](https://vaultscan.site)** | Security scanner for AI-built apps |
